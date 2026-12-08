@@ -2,7 +2,7 @@
 
 pkgname=mullvad-browser-bin
 _pkgname=mullvad-browser
-pkgver=16.0.3
+pkgver=16.0.4
 pkgrel=1
 pkgdesc='Privacy-focused web browser by Mullvad VPN and the Tor Project (binary release)'
 arch=(x86_64 aarch64)
@@ -25,9 +25,9 @@ source_aarch64=("https://cdn.mullvad.net/browser/$pkgver/$_pkgname-linux-aarch64
 # gpg --import keys/pgp/EF6E286DDA85EA2A4BA7DE684E2C6E8793298290.asc
 validpgpkeys=('EF6E286DDA85EA2A4BA7DE684E2C6E8793298290')
 sha256sums=('5171d67e98b54082a9c60e0aa58c2a3a54c003d563f15ecb9d72f19b29d0f09f')
-sha256sums_x86_64=('73deadb98edae3ca88d6607681bd904e9cba61efd429386970e2ee5749f86bed'
+sha256sums_x86_64=('d84c0439872b2e7bc021be9a6e8d5e486337eb84c4adddbc39309393687764ac'
                    'SKIP')
-sha256sums_aarch64=('88acbf4c731932a2f38246d7b53d2ebea82e0683a8c4d43dd332bd3403ecb862'
+sha256sums_aarch64=('1d6cdeda7d728dcb175aa3f04fca0be5146623e5ed702ed1a475c09e8710709a'
                     'SKIP')
 
 package() {
